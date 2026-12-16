@@ -9,6 +9,9 @@
  * License: MIT
  */
 
+#ifndef _GNU_SOURCE
+  #define _GNU_SOURCE
+#endif
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdint.h>
 #include <stdio.h>
@@ -20,7 +23,6 @@
   #define WIN32_LEAN_AND_MEAN
   #include <windows.h>
 #else
-  #define _GNU_SOURCE
   #include <time.h>
   #include <pthread.h>
   #include <sched.h>
