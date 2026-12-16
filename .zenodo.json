@@ -1,0 +1,25 @@
+{
+  "title": "ci-regression-gate-c17: Empirical MDE & ROC Local CI Regression Gate Artifact (ZND-04)",
+  "description": "Zero-dependency ISO C17 artifact accompanying ZND-04 ('Automated Detection of Silent Performance Regressions in Local Zero-Cloud CI'). Injects exact ground-truth slowdowns (0%, +1%, +2%, +3%, +5%, +10%, +20%) across 280 real hardware CI trials comparing sequential Welch t-test, sequential median, and Merun ABBA+IQR (r=15, rIQR <= 5%, 13/15 exact binomial sign test), achieving a +2.0% Minimum Detectable Effect Size (95.0% power, 0.0% false alarms) and 5.4x-10.8x lower MAE.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Morbeck, R.",
+      "affiliation": "Merun Labs, Brasília, DF, Brazil",
+      "orcid": "0009-0009-8291-4263"
+    }
+  ],
+  "keywords": [
+    "performance regression detection",
+    "local CI",
+    "minimum detectable effect",
+    "ROC analysis",
+    "ABBA interleaving",
+    "binomial sign test",
+    "ISO C17",
+    "reproducibility"
+  ],
+  "language": "eng"
+}
