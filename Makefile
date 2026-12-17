@@ -1,5 +1,5 @@
 CC ?= cc
-CFLAGS ?= -O2 -std=c17 -Wall -Wextra -pthread
+CFLAGS ?= -O2 -std=c17 -Wall -Wextra -Werror -pthread
 LDFLAGS ?= -lm -pthread
 
 all: ci_mde_bench
