@@ -1,12 +1,12 @@
 # ci-regression-gate-c17
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25305919.svg)](https://doi.org/10.5281/zenodo.25305919)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25305918.svg)](https://doi.org/10.5281/zenodo.25305918)
 [![Standard: ISO C17](https://img.shields.io/badge/Standard-ISO%20C17-00599C.svg)]()
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8291--4263-A6CE39.svg)](https://orcid.org/0009-0009-8291-4263)
 [![Bitcoin Prior Art](https://img.shields.io/badge/Bitcoin%20Block-%23980431-F7931A.svg)](proof/registrarobra/README.md)
 
-**Reproducible artifact (`v1.1.0`, ACM/IEEE/USENIX empirical standard) for ZND-04:** *"Automated Detection of Silent Performance Regressions in Local Zero-Cloud CI: Dual-Silicon Empirical MDE and ROC Analysis"* (R. Morbeck, Merun Labs, Brasília, DF, Brazil).
+**Reproducible artifact (`v1.2.0`, ACM/IEEE/USENIX empirical standard) for ZND-04:** *"Automated Detection of Silent Performance Regressions in Local Zero-Cloud CI: Dual-Silicon Empirical MDE and ROC Analysis"* (R. Morbeck, Merun Labs, Brasília, DF, Brazil).
 
 ## Overview
 
